@@ -2,6 +2,8 @@
 
 Research snapshot · 19 December 2026 · US prices before tax · Inference only
 
+For a company-by-company comparison, see [Open models by company](OPEN-MODELS.md), including Revolut’s GLM deployment, Amazon Ergo and Chronos-3, and local alternatives for coding, administration and DeFi.
+
 **My pick is one 128 GB NVIDIA GB10 machine running Qwen3.6-35B-A3B NVFP4 through vLLM.** Start with four simultaneous generations, one per member, and queue the rest. Give everyone a browser interface and developers a private API endpoint. Test Qwen3.8-27B against it on real code before committing. If the group wants OpenAI weights specifically, choose **gpt-oss-120b** on that machine.
 
 **Spend the first $16 on a test.** [GPUwerk advertises a dedicated DGX Spark at $0.79/hour](https://gpuwerk.com/blog/qwen4-35b-a3b-dgx-spark/). Twenty hours costs $15.80 before extras. Use public code and synthetic business data there. If all processing must stay on premises, borrow a machine or arrange an on-site trial instead. A rental is useful for sizing, but it does not meet a local-only privacy requirement.
