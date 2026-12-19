@@ -2,7 +2,7 @@
 
 Research snapshot · 19 December 2026 · US prices before tax · Inference only
 
-Running the small CPU pilot? See [Vultr setup and troubleshooting](VULTR-SETUP.md) for private access and the fix for context errors on short messages.
+Running the small CPU pilot? See [Web UI Setup](WEB-UI-SETUP.md) for private access and the fix for context errors on short messages.
 
 For a company-by-company comparison, see [Open models by company](OPEN-MODELS.md), including Revolut’s GLM deployment, Amazon Ergo and Chronos-3, and local alternatives for coding, administration and DeFi.
 

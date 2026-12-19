@@ -1,4 +1,4 @@
-# Private Vultr pilot | Open WebUI and Ollama
+# Web UI Setup
 
 19 December 2026 · Open WebUI 0.14.3 · Ollama 0.40.24 · `qwen3.5:2b` Q8_0
 
