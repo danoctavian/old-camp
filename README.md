@@ -2,6 +2,8 @@
 
 Research snapshot · 19 December 2026 · US prices before tax · Inference only
 
+Running the small CPU pilot? See [Vultr setup and troubleshooting](VULTR-SETUP.md) for private access and the fix for context errors on short messages.
+
 For a company-by-company comparison, see [Open models by company](OPEN-MODELS.md), including Revolut’s GLM deployment, Amazon Ergo and Chronos-3, and local alternatives for coding, administration and DeFi.
 
 **My pick is one 128 GB NVIDIA GB10 machine running Qwen3.6-35B-A3B NVFP4 through vLLM.** Start with four simultaneous generations, one per member, and queue the rest. Give everyone a browser interface and developers a private API endpoint. Test Qwen3.8-27B against it on real code before committing. If the group wants OpenAI weights specifically, choose **gpt-oss-120b** on that machine.
