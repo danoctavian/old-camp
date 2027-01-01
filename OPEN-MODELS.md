@@ -167,6 +167,13 @@ The sizes below refer to the specific published packages. Some have smaller deri
 | InclusionAI | [Ling 3.2 Flash](https://huggingface.co/inclusionAI/Ling-3.2-flash) | [575 GB](https://huggingface.co/inclusionAI/Ling-3.2-flash/tree/main), MIT | 560B total, 25B active. Multimodal engineering and document tasks. |
 | Amazon | [Ergo](https://huggingface.co/Amazon-FMR/Ergo) | [626 GB](https://huggingface.co/Amazon-FMR/Ergo/tree/main), Amazon-specific | Large coding and professional-work reference. |
 | Moonshot AI | [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) | [1.56 TB](https://huggingface.co/moonshotai/Kimi-K3.1-Pro/tree/main), model-specific | High-end reference for long agent tasks. Outside the shared desktop budget. |
+| River AI | [River-1-Base](https://huggingface.co/riverai-org/River-1-Base) | 5.32 TB, [River Open Model License](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE) | 2.66T total, 52.8B active per token, 1,048,576-token context. Pretrained for text and code completion without chat tuning. |
+
+### River AI
+
+In its [31 December 2026 announcement](https://x.com/river_ai_inc/status/2138699333369495631), River AI reports that four people completed the project in 60 days using 2,304 NVIDIA GB300 GPUs and achieved 57% model FLOPs utilisation during training. The reported 96:1 sparsity applies to routed experts. Each token selects 16 of 1,536 experts per layer.
+
+**Why it exceeds 128 GB.** Different tokens can select different experts, so the server needs access to the full set of weights. River’s [serving notes](https://huggingface.co/riverai-org/River-1-Base#serving-notes) estimate about 1.88 TB of GPU memory for packed NVFP4/MXFP8 weights plus 469 GB of host RAM for two lookup tables. Those tables alone exceed the GB10’s entire memory before any context cache.
 
 ## What to test first
 
